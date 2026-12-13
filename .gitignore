@@ -1,0 +1,13 @@
+# elizabethlawson-lab local ignores (287107)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+.coverage
+*.log
+.mypy_cache/
+coverage.xml
